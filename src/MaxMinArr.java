@@ -4,8 +4,8 @@
         int[] numArr = ArrayUtility.inputArray();
         int minimum = min(numArr);
         int maximum = max(numArr);
-        System.out.println(minimum);
-        System.out.println(maximum);
+        System.out.println("min of the array is : "+minimum);
+        System.out.println("min of the array is : "+maximum);
     }
     public static int min (int[]numArr){
         if(numArr.length == 0){
