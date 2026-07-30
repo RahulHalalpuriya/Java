@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class OccurrencesArr{
+class OccurrencesArray{
     public static void main (String[]args){
         Scanner user = new Scanner (System.in);
         int[] numArr = ArrayUtility.inputArray();

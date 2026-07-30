@@ -1,5 +1,5 @@
 import java.util.Scanner;
-class AreaOfTri {
+class AreaOfTriangle {
     public static void main(String []args){
         Scanner user= new Scanner(System.in);
         System.out.println("please enter a height and base of triangle: ");
